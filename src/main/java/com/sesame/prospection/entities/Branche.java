@@ -1,0 +1,13 @@
+package com.sesame.prospection.entities;
+
+public enum Branche {
+    IND_AGROALIMENT,
+    IND_CHIMIQUES,
+    IND_MATERIAL_CONSTRUCTION_CERAMIQUE,
+    IND_DIVERSE,
+    IND_BOIS_LIEGE,
+    IND_CUIR_CHAUSSURE,
+    IND_MECANIC_METAL,
+    IND_TEXTILE,
+    IND_ELECTRIC_ELECTRO
+}
